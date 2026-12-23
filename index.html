@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Triveni | Developer Portfolio</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+
+body{
+ font-family:Arial,sans-serif;
+ background:#0b1120;
+ color:#f1f5f9;
+ line-height:1.7;
+}
+
+header{
+ background:#151e32;
+ padding:18px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:12px;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+
+.logo{
+ color:#60a5fa;
+ font-size:25px;
+ font-weight:bold;
+}
+
+nav a{
+ color:#ddd;
+ text-decoration:none;
+ margin:6px;
+ font-size:14px;
+}
+
+nav a:hover{color:#60a5fa}
+
+section{
+ padding:65px 9%;
+ scroll-margin-top:65px;
+}
+
+.hero{
+ min-height:75vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+}
+
+.hero h1{
+ font-size:clamp(36px,7vw,58px);
+ line-height:1.2;
+ margin:15px 0;
+}
+
+.blue{color:#60a5fa}
+
+p{color:#cbd5e1}
+
+h2{
+ color:#60a5fa;
+ font-size:29px;
+ margin-bottom:20px;
+}
+
+.card{
+ background:#151e32;
+ border:1px solid #334155;
+ padding:23px;
+ border-radius:13px;
+}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;
+}
+
+.card h3{
+ color:#93c5fd;
+ margin-bottom:10px;
+}
+
+.skills{
+ display:flex;
+ flex-wrap:wrap;
+ gap:12px;
+ margin-top:15px;
+}
+
+.skill{
+ background:#1e293b;
+ color:#bfdbfe;
+ padding:9px 16px;
+ border-radius:20px;
+ font-size:14px;
+}
+
+.btn{
+ display:inline-block;
+ background:#2563eb;
+ color:white;
+ text-decoration:none;
+ padding:11px 20px;
+ border-radius:8px;
+ margin:18px 8px 0 0;
+}
+
+.btn:hover{background:#1d4ed8}
+
+footer{
+ background:#151e32;
+ padding:25px;
+ text-align:center;
+ color:#94a3b8;
+}
+
+a{overflow-wrap:anywhere}
+
+@media(max-width:600px){
+ header{
+  flex-direction:column;
+  align-items:flex-start;
+ }
+ nav a{
+  display:inline-block;
+  margin:5px;
+ }
+ section{padding:45px 7%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">Triveni.</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#learning">Learning</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <p class="blue">WELCOME TO MY PORTFOLIO</p>
+ <h1>
+  Hi, I'm Triveni 👋<br>
+  <span class="blue">Aspiring Developer</span>
+ </h1>
+ <p>
+  A student passionate about programming,
+  technology, Artificial Intelligence and
+  building real-world projects.
+ </p>
+ <div>
+  <a class="btn" href="#projects">Explore Projects</a>
+  <a class="btn" href="#contact">Let's Connect</a>
+ </div>
+</section>
+
+<section id="about">
+ <h2>About Me</h2>
+ <div class="card">
+  <p>
+   I am a second-year student with an interest
+   in software development, Python programming
+   and Artificial Intelligence.
+
+   I have basic knowledge of programming and
+   web development. I enjoy exploring new
+   technologies, learning through practice and
+   developing innovative project ideas.
+
+   My goal is to strengthen my technical skills,
+   build practical applications and gain
+   real-world experience through internships
+   and collaboration.
+  </p>
+ </div>
+</section>
+
+<section id="skills">
+ <h2>Technical Skills</h2>
+ <p>My current knowledge and foundations:</p>
+ <div class="skills">
+  <span class="skill">Python - Basics</span>
+  <span class="skill">Java - Basics</span>
+  <span class="skill">C - Basics</span>
+  <span class="skill">Data Structures</span>
+  <span class="skill">Algorithms</span>
+  <span class="skill">HTML - Basics</span>
+  <span class="skill">CSS - Basics</span>
+  <span class="skill">GitHub - Beginner</span>
+ </div>
+</section>
+
+<section id="projects">
+ <h2>My Projects</h2>
+ <div class="grid">
+
+  <div class="card">
+   <h3>Raithu Mitra 🌱</h3>
+   <p>
+    A farmer-support application concept
+    focused on voice-based AI interaction,
+    farmer registration and feedback.
+   </p>
+   <p><br>Status: Concept / In Development</p>
+  </div>
+
+  <div class="card">
+   <h3>Python Mini Projects</h3>
+   <p>
+    Beginner programming practice through
+    number guessing games, quiz programs
+    and other Python exercises.
+   </p>
+   <p><br>Status: Learning and Building</p>
+  </div>
+
+  <div class="card">
+   <h3>Personal Portfolio</h3>
+   <p>
+    My personal website built using HTML
+    and CSS to showcase my skills,
+    projects and learning journey.
+   </p>
+   <p><br>Status: Building</p>
+  </div>
+
+ </div>
+</section>
+
+<section id="learning">
+ <h2>Currently Exploring</h2>
+ <p>My next learning goals:</p>
+ <div class="skills">
+  <span class="skill">Advanced Python</span>
+  <span class="skill">JavaScript</span>
+  <span class="skill">SQL & Databases</span>
+  <span class="skill">AI & Machine Learning</span>
+  <span class="skill">Full-Stack Development</span>
+ </div>
+</section>
+
+<section id="certificates">
+ <h2>Certifications & Achievements</h2>
+ <div class="card">
+  <h3>NASSCOM Agentic AI Fundamentals</h3>
+  <p>
+   Learning about Artificial Intelligence
+   and Agentic AI fundamentals.
+  </p>
+  <br>
+  <p>
+   Interested in continuous learning,
+   workshops, certifications and
+   professional development.
+  </p>
+ </div>
+</section>
+
+<section id="contact">
+ <h2>Let's Connect</h2>
+ <div class="card">
+  <p>
+   I am open to learning opportunities,
+   internships, hackathons and
+   project collaborations.
+  </p>
+  <br>
+  <p>
+   GitHub:
+   <a href="https://github.com/trivenimaram946-netizen"
+   target="_blank">My GitHub Profile</a>
+  </p>
+  <p>LinkedIn: Add your profile link later.</p>
+  <p>Email: Add your professional email later.</p>
+ </div>
+</section>
+
+<footer>
+ <p>Designed & Developed by Triveni | 2026</p>
+ <p>Learning Today, Building Tomorrow 🚀</p>
+</footer>
+
+</body>
+</html>
